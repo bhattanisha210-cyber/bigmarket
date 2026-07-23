@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+.DS_Store
+easygrocer_flutter/.dart_tool/
+easygrocer_flutter/build/
+easygrocer_flutter/.pub-cache/
+easygrocer_flutter/.pub/
